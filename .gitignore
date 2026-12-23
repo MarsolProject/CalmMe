@@ -1,0 +1,11 @@
+# Screenshots from test.cjs that aren't used by the map picker
+/air-conditioner.png
+/garage.png
+/home.png
+/living.png
+/loop.png
+/sofa.png
+/valley.png
+node_modules/
+.env
+.env.*
